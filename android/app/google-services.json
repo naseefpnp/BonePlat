@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "171595510468",
+    "project_id": "what-if-b3d0e",
+    "storage_bucket": "what-if-b3d0e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:171595510468:android:8289bf1974aeafe0350f91",
+        "android_client_info": {
+          "package_name": "com.example.what_if"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDf_KCnBhXMKXzpyoHFKxiD2UU6nnyhs_A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
